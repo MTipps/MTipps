@@ -80,11 +80,11 @@ Helping teams transition older platforms to modern stacks like **Vue + NestJS**.
 ## ✍️ Latest Writing
 
 <!-- BLOG-POST-LIST:START -->
+- [Some Things Can Wait Until January](https://www.leadingwithempathy.blog/some-things-can-wait-until-january/)
 - [Before You Move From Developer to Manager](https://www.leadingwithempathy.blog/before-you-move-from-developer-to-manager/)
 - [Helping Junior Developers Understand the Bigger System](https://www.leadingwithempathy.blog/helping-junior-developers-understand-the-bigger-system/)
 - [The Small Signs Your Team Is Growing in Confidence](https://www.leadingwithempathy.blog/the-small-signs-your-team-is-growing-in-confidence/)
 - [Why Management Can Feel Lonely When Your Team Is Doing Well](https://www.leadingwithempathy.blog/why-management-can-feel-lonely-when-your-team-is-doing-well/)
-- [Why Engineering Managers Need Context, Not Another Resilience Lesson](https://www.leadingwithempathy.blog/why-engineering-managers-need-context-not-another-resilience-lesson/)
 <!-- BLOG-POST-LIST:END -->
 
 I write about:
